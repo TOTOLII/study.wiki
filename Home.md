@@ -1,1 +1,1 @@
-Welcome to the study wiki!
+https://www.freeconferencecall.com/wall/352_class/viewer
